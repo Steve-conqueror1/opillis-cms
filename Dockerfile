@@ -14,4 +14,8 @@ RUN npm run build
 
 EXPOSE 1337
 
-CMD ["npm", "run", "start"]
+# production
+# CMD ["npm", "run", "start"] 
+
+# development
+CMD ["npm", "run", "develop"] 
